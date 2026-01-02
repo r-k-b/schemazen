@@ -45,6 +45,9 @@
             "/maxcpucount:1"
           ];
           executables = [ "SchemaZen" ];
+          postFixup = ''
+            ln -s $out/bin/SchemaZen $out/bin/schemazen
+          '';
           projectFile = "./Console/Console.csproj";
           nugetDeps =
             # update/generate this with:
